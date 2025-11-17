@@ -4,7 +4,7 @@ Proiektu honen garapenean Git eta GitHub erabiliko dira bertsioen kontrolerako e
 
 ---
 
-## 🌱 Adarrak sortzea
+##  Adarrak sortzea
 Lan berri bat hasteko:
 git checkout -b izena/eginbeharra
 
@@ -13,7 +13,7 @@ Copiar código
 
 ---
 
-## 📌 Issues
+##  Issues
 Issues erabiliko dira:
 - Zereginak sortzeko  
 - Akatsak dokumentatzeko  
@@ -26,7 +26,7 @@ Issue batek eduki behar du:
 
 ---
 
-## 🔁 Pull Request-ak (PR)
+##  Pull Request-ak (PR)
 PR-en bidez igoko da kode guztia.
 
 ### Prozedura:
@@ -43,7 +43,7 @@ Copiar código
 
 ---
 
-## ✔️ Commits gomendioak
+##  Commits gomendioak
 - Mezu labur eta argiak  
 - Ekintza + elementua:  
   - `fix: arazoa X konpondua`  
