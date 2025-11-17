@@ -9,7 +9,7 @@ Lan berri bat hasteko:
 git checkout -b izena/eginbeharra
 
 yaml
-Copiar código
+
 
 ---
 
