@@ -2,19 +2,19 @@
 
 Proiektuaren garapena egituratu eta antolatzeko metodologia honako hau izango da:
 
-## 🔄 Metodologia
+## Metodologia
 - Kanban edo Scrum sinplifikatua  
 - Taulak GitHub Projects-en
 
-## 🧩 Zereginak
+## Zereginak
 - Issues bidez antolatu  
 - Lehentasunak etiketekin markatu  
 - Erabiltzaile arduradunak esleitu
 
-## 🔍 Kodearen berrikuspena
+## Kodearen berrikuspena
 - PR guztiak berrikusi behar dira  
 - Gutxienez pertsona 1ek onartu  
 - Estiloa eta egitura koherente mantendu
 
-## 🚀 Deploy
+## Deploy
 - Zerbitzariaren dokumentazioan oinarritua  
