@@ -22,4 +22,3 @@ Hemen jasoko dira proiektuak eskaintzen dituen endpoint guztiak.
 - Frontend: HTML/CSS/JS edo framework bat  
 - Datu-basea: MySQL
 
-Fitxategien egitura ere azaldu dezakezu hemen.
