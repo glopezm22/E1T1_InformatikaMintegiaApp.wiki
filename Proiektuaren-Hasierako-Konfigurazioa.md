@@ -3,8 +3,8 @@
 Hemen azaltzen da nola deskargatu, instalatu eta abiarazi proiektua.
 
 ## 1. Errepositorioa klonatu
-git clone https://github.com/TU-USUARIO/TU-REPOA.git
-cd TU-REPOA
+git clone https://github.com/glopezm22/E1T1_InformatikaMintegiaApp.git
+cd E1T1_InformatikaMintegiaApp
 
 shell
 Copiar código
