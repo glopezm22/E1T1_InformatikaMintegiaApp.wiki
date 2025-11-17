@@ -7,9 +7,6 @@ git clone https://github.com/glopezm22/E1T1_InformatikaMintegiaApp.git
 
 cd E1T1_InformatikaMintegiaApp
 
-shell
-Copiar código
-
 ## 2. Mendekotasunak instalatu
 npm install
 
