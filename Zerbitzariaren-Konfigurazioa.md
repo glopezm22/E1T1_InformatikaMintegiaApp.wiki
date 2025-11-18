@@ -43,13 +43,13 @@ Back konfigurazioa:
 FTP zerbitzua instalatzeko:
 
 ```
-- apt install vsftpd
+apt install vsftpd
 ```
 
 FTP zerbitzuaren konfigurazio-fitxategian sartzeko:
 
 ```
-- sudo nano /etc/vsftpd.conf
+sudo nano /etc/vsftpd.conf
 ```
 
 Hurrengo konfigurazioak aplikatu ditugu:
