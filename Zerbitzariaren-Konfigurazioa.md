@@ -42,6 +42,17 @@ SSH konfigurazioa:
 - Bezeroak bidaltzen dituen hizkuntza-ingurune aldagaiak onartzen ditu.
 - SFTP azpisistemarako exekutagarria zein den ezartzen du.
 
+
+FTP zerbitzua kontrolatzeko komandoak
+
+```
+sudo systemctl start ssh
+sudo systemctl stop ssh
+sudo systemctl restart ssh
+sudo systemctl status ssh
+```
+
+
 ### HTTPS
 
 ```
@@ -78,6 +89,16 @@ sudo systemctl reload apache2
 sudo systemctl restart apache2
 sudo systemctl enable apache2
 ```
+
+HTTP zerbitzua kontrolatzeko komandoak
+```
+sudo systemctl start apache2
+sudo systemctl stop apache2
+sudo systemctl restart apache2
+sudo systemctl reload apache2
+sudo systemctl status apache2
+```
+
 
  
 ### FTP
@@ -118,7 +139,15 @@ Erabiltzeileei zerbitzarira sarbidea ukatzeko lista hau sortzen dugu:
 
 <img width="1168" height="320" alt="Captura de pantalla 2025-11-18 090258" src="https://github.com/user-attachments/assets/0d76d429-1cac-48b3-8913-b866b79eaaa9" />
 
+FTP zerbitzua kontrolatzeko komandoak
+
 ```
+sudo systemctl start vsftpd
+sudo systemctl stop vsftpd
+sudo systemctl restart vsftpd
+sudo systemctl status vsftpd
+```
+
 
 ### MySQL konfigurazioa
 - Sortu datu-basea  
