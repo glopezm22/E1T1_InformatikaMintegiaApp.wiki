@@ -14,31 +14,72 @@ Hurrengo atalean proiektua exekutatzeko behar den zerbitzariaren konfigurazioa a
 ## Instalazio urratsak
 ### SSH
 
+SSH instalatzeko 
+
+```
+ apt install ssh 
+```
+
 SSH konfigurazioa:
 
 
 <img width="1202" height="756" alt="Captura de pantalla 2025-11-18 085830" src="https://github.com/user-attachments/assets/9bcda6cf-3ac5-4a52-84be-e78e8134d9a1" />
 
--A
+- Portua 22-ean ezarri da. 
+- Autentifikazio denbora: 3 minutu (180 segundu) 
+- Root logeatu daiteke: ez
+- Erabiltzaile kopurua, gehienez: 2 
+- Erabiltzaile baimenduak: backuser
+
 
 <img width="1198" height="698" alt="Captura de pantalla 2025-11-18 085853" src="https://github.com/user-attachments/assets/aa7482b8-ba33-4d92-a0d7-492a80c5aa9d" />
 
+- Teklatuzko autentifikazio interaktiboa desgaitzen du.
+- Aplikazio grafikoen ejekuzioa aktibatuko dugu, “X11Forwarding”-a aktibatuz. 
+- PAM bidezko autentifikazioa gaitzen du.
+- Saio-hasierako mezu estandarra ez erakustea agintzen du.
+- Bezeroaren bizirik-egotearen egiaztapena 300 segundoro bidaltzen du.
+- Bezeroak bidaltzen dituen hizkuntza-ingurune aldagaiak onartzen ditu.
+- SFTP azpisistemarako exekutagarria zein den ezartzen du.
 
 ### HTTPS
 
+```
+apt install apache2
+```
 
 Front konfigurazioa:
 
 <img width="979" height="695" alt="Captura de pantalla 2025-11-18 085447" src="https://github.com/user-attachments/assets/f86563b2-9834-476f-abe2-b5db5abb0212" />
 
-
+- Izena ipintzen du.
+- Ruta ipintzen dugu, views fitxategira.
+- Baimena denoei ematen dugu.
+- Ziurtasunaren ruta ipintzen dugu.
+- Errore ruta ipintzen dugu.
 
 Back konfigurazioa:
 
 <img width="1119" height="696" alt="Captura de pantalla 2025-11-18 085612" src="https://github.com/user-attachments/assets/500ac485-bfcd-4038-a0c0-d1b16d5ca76c" />
 
 
+- Izena ipintzen du.
+- Ruta ipintzen dugu, scr fitxategira.
+- Baimena denoei ematen dugu.
+- Ziurtasunaren ruta ipintzen dugu.
+- Errore ruta ipintzen dugu.
 
+
+Aktibatzeko komando hauek ipiniko dugu
+
+```
+sudo a2ensite fron/back.conf
+sudo systemctl reload apache2
+sudo systemctl restart apache2
+sudo systemctl enable apache2
+```
+
+ 
 ### FTP
 FTP zerbitzua instalatzeko:
 
@@ -77,6 +118,7 @@ Erabiltzeileei zerbitzarira sarbidea ukatzeko lista hau sortzen dugu:
 
 <img width="1168" height="320" alt="Captura de pantalla 2025-11-18 090258" src="https://github.com/user-attachments/assets/0d76d429-1cac-48b3-8913-b866b79eaaa9" />
 
+```
 
 ### MySQL konfigurazioa
 - Sortu datu-basea  
