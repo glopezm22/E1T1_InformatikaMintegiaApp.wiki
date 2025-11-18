@@ -20,6 +20,9 @@ SSH instalatzeko
  apt install ssh 
 ```
 
+
+```
+
 SSH konfigurazioa:
 
 
