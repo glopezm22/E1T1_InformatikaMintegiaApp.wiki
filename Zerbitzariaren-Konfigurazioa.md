@@ -20,7 +20,10 @@ SSH instalatzeko
  apt install ssh 
 ```
 
+SSH zerbitzuaren konfigurazio-fitxategian sartzeko:
 
+```
+sudo nano /etc/ssh/sshd.config
 ```
 
 SSH konfigurazioa:
@@ -61,6 +64,12 @@ sudo systemctl status ssh
 ```
 apt install apache2
 ```
+HTTP zerbitzuaren konfigurazio-fitxategian sartzeko:
+
+```
+sudo nano etc/apache2/sites-available/front.conf
+```
+
 
 Front konfigurazioa:
 
