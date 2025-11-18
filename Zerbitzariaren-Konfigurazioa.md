@@ -3,11 +3,11 @@
 Hurrengo atalean proiektua exekutatzeko behar den zerbitzariaren konfigurazioa azaltzen da.
 
 ## Sistema Eragilea
-- Ubuntu 22.04 / Windows 10 / macOS (erabili duzuena zehaztu)
+- Ubuntu 22.04
 
 ## Beharrezko softwarea
 - Node.js 18+  
-- MySQL / MariaDB  
+- MySQL
 - Git  
 - NPM / Yarn  
 
