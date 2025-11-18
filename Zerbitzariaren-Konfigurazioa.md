@@ -53,7 +53,7 @@ sudo nano /etc/vsftpd.conf
 ```
 
 Hurrengo konfigurazioak aplikatu ditugu:
-<img width="774" height="701" alt="Captura de pantalla 2025-11-18 081016" src="https://github.com/user-attachments/assets/4480d26e-d39d-48
+<img width="774" height="701" alt="Captura de pantalla 2025-11-18 081016" src="https://github.com/user-attachments/assets/4480d26e-d39d-48fe-b0b1-914e802fab14" />
 
 
 - listen=YES: ipv4 protokolotik entzun ahal izateko
