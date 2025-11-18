@@ -14,17 +14,46 @@ Hurrengo atalean proiektua exekutatzeko behar den zerbitzariaren konfigurazioa a
 ## Instalazio urratsak
 ### SSH
 
+SSH konfigurazioa:
+
+
+<img width="1202" height="756" alt="Captura de pantalla 2025-11-18 085830" src="https://github.com/user-attachments/assets/9bcda6cf-3ac5-4a52-84be-e78e8134d9a1" />
+
+-A
+
+<img width="1198" height="698" alt="Captura de pantalla 2025-11-18 085853" src="https://github.com/user-attachments/assets/aa7482b8-ba33-4d92-a0d7-492a80c5aa9d" />
+
 
 ### HTTPS
 
 
+Front konfigurazioa:
+
+<img width="979" height="695" alt="Captura de pantalla 2025-11-18 085447" src="https://github.com/user-attachments/assets/f86563b2-9834-476f-abe2-b5db5abb0212" />
+fe-b0b1-914e802fab14" />
+
+
+Back konfigurazioa:
+
+<img width="1119" height="696" alt="Captura de pantalla 2025-11-18 085612" src="https://github.com/user-attachments/assets/500ac485-bfcd-4038-a0c0-d1b16d5ca76c" />
+
+
+
 ### FTP
 FTP zerbitzua instalatzeko:
+
+```
 - apt install vsftpd
+```
+
 FTP zerbitzuaren konfigurazio-fitxategian sartzeko:
+
+```
 - sudo nano /etc/vsftpd.conf
+```
+
 Hurrengo konfigurazioak aplikatu ditugu:
-<img width="774" height="701" alt="Captura de pantalla 2025-11-18 081016" src="https://github.com/user-attachments/assets/4480d26e-d39d-48fe-b0b1-914e802fab14" />
+<img width="774" height="701" alt="Captura de pantalla 2025-11-18 081016" src="https://github.com/user-attachments/assets/4480d26e-d39d-48
 
 
 - listen=YES: ipv4 protokolotik entzun ahal izateko
@@ -62,4 +91,6 @@ DB_USER=root
 DB_PASS=******
 DB_NAME=proiektua
 PORT=3000
+
+
 
