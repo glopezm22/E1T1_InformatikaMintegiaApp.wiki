@@ -17,7 +17,7 @@ Hurrengo atalean proiektua exekutatzeko behar den zerbitzariaren konfigurazioa a
 SSH instalatzeko 
 
 ```
- apt install ssh 
+ apt install openssh 
 ```
 
 SSH zerbitzuaren konfigurazio-fitxategian sartzeko:
