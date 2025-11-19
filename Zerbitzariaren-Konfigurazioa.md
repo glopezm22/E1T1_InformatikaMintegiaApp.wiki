@@ -29,7 +29,8 @@ sudo nano /etc/ssh/sshd.config
 SSH konfigurazioa:
 
 
-<img width="1202" height="756" alt="Captura de pantalla 2025-11-18 085830" src="https://github.com/user-attachments/assets/9bcda6cf-3ac5-4a52-84be-e78e8134d9a1" />
+<img width="1198" height="698" alt="Captura de pantalla 2025-11-18 085853" src="https://github.com/user-attachments/assets/aa7482b8-ba33-4d92-a0d7-492a80c5aa9d" />
+
 
 - Portua 22-ean ezarri da. 
 - Autentifikazio denbora: 3 minutu (180 segundu) 
@@ -37,8 +38,7 @@ SSH konfigurazioa:
 - Erabiltzaile kopurua, gehienez: 2 
 - Erabiltzaile baimenduak: backuser
 
-
-<img width="1198" height="698" alt="Captura de pantalla 2025-11-18 085853" src="https://github.com/user-attachments/assets/aa7482b8-ba33-4d92-a0d7-492a80c5aa9d" />
+<img width="1202" height="756" alt="Captura de pantalla 2025-11-18 085830" src="https://github.com/user-attachments/assets/9bcda6cf-3ac5-4a52-84be-e78e8134d9a1" />
 
 - Teklatuzko autentifikazio interaktiboa desgaitzen du.
 - Aplikazio grafikoen ejekuzioa aktibatuko dugu, “X11Forwarding”-a aktibatuz. 
