@@ -161,19 +161,6 @@ sudo systemctl status vsftpd
 ```
 
 
-### MySQL konfigurazioa
-- Sortu datu-basea  
-- Aldatu `user`, `password` eta `host` `.env` fitxategian  
-
-## Ingurune Aldagaiak (`.env`)
-
-
-DB_HOST=localhost
-DB_USER=root
-
-DB_PASS=******
-DB_NAME=proiektua
-PORT=3000
 
 
 
