@@ -29,7 +29,7 @@ sudo nano /etc/ssh/sshd.config
 SSH konfigurazioa:
 
 
-<img width="1198" height="698" alt="Captura de pantalla 2025-11-18 085853" src="https://github.com/user-attachments/assets/aa7482b8-ba33-4d92-a0d7-492a80c5aa9d" />
+<img width="810" height="664" alt="Captura de pantalla 2025-11-19 133038" src="https://github.com/user-attachments/assets/09a8b1be-1565-4e5e-bd7c-79e4811d0091" />
 
 
 - Portua 22-ean ezarri da. 
@@ -38,6 +38,7 @@ SSH konfigurazioa:
 - Erabiltzaile kopurua, gehienez: 2 
 - Erabiltzaile baimenduak: backuser
 - Pasahitz bidezko saioa desgaitzen du
+- Sortutako key-rekin saioa hastea usten du.
 
 <img width="1202" height="756" alt="Captura de pantalla 2025-11-18 085830" src="https://github.com/user-attachments/assets/9bcda6cf-3ac5-4a52-84be-e78e8134d9a1" />
 
