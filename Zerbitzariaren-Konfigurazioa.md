@@ -37,6 +37,7 @@ SSH konfigurazioa:
 - Root logeatu daiteke: ez
 - Erabiltzaile kopurua, gehienez: 2 
 - Erabiltzaile baimenduak: backuser
+- Pasahitz bidezko saioa desgaitzen du
 
 <img width="1202" height="756" alt="Captura de pantalla 2025-11-18 085830" src="https://github.com/user-attachments/assets/9bcda6cf-3ac5-4a52-84be-e78e8134d9a1" />
 
@@ -49,7 +50,7 @@ SSH konfigurazioa:
 - SFTP azpisistemarako exekutagarria zein den ezartzen du.
 
 
-FTP zerbitzua kontrolatzeko komandoak
+SSH zerbitzua kontrolatzeko komandoak
 
 ```
 sudo systemctl start ssh
@@ -137,14 +138,20 @@ Hurrengo konfigurazioak aplikatu ditugu:
 - write_enable=YES: ftp-tik fitxategiak/direktoriak idazteko habilitatuta
 - anon_upload_enable=YES: erabiltzaile anonimoak fitxategiak igo ahal izateko
 - anon_mkdir_write_enable=YES: erabiltzaile anonimoak direktorioak sortzeko
-<img width="698" height="371" alt="Captura de pantalla 2025-11-18 080806" src="https://github.com/user-attachments/assets/48d2647e-3f16-4665-8936-9cdcb90cbf7b" />
-
-
 - dirmesssage_enable=YES: direktorioetan ipinitako mezuak funtzionatzeko
 - use_localtime=YES: lokaleko denbora erakusteko
 - xferlog_enable=YES: egiten diren akzioen registro bat eramateko
-- connect_from_port_20=YES: ftp-aren portua 20 da, gaituta
 
+
+<img width="698" height="371" alt="Captura de pantalla 2025-11-18 080806" src="https://github.com/user-attachments/assets/48d2647e-3f16-4665-8936-9cdcb90cbf7b" />
+
+# Segurtasuna
+- secure_chroot_dir=/var/run/vsftpd/empty
+- pam_service_name=vsftpd
+# Erabiltzaile zerrenda
+- userlist_enable=YES
+- userlist_file=/etc/vsftpd.userlist
+- userlist_deny=NO
 
 Erabiltzeileei zerbitzarira sarbidea ukatzeko lista hau sortzen dugu:
 
