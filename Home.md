@@ -4,8 +4,4 @@ Ongi etorri proiektu honen Wiki orrira. Hemen jasoko da garapenerako beharrezko 
 
 ## Edukiak
 - [[Zerbitzariaren Konfigurazioa]]
-- [[Proiektuaren Hasierako Konfigurazioa]]
 - [[Git eta GitHub Erabilera]]
-- [[Garapen Prozesua]]
-- [[API eta Arkitektura]]
-- [[README Hedatua]]
