@@ -77,7 +77,7 @@ Front konfigurazioa:
 <img width="979" height="695" alt="Captura de pantalla 2025-11-18 085447" src="https://github.com/user-attachments/assets/f86563b2-9834-476f-abe2-b5db5abb0212" />
 
 - Izena ipintzen du.
-- Ruta ipintzen dugu, views fitxategira.
+- Ruta ipintzen dugu, views karpetara.
 - Baimena denoei ematen dugu.
 - Ziurtasunaren ruta ipintzen dugu.
 - Errore ruta ipintzen dugu.
@@ -88,7 +88,7 @@ Back konfigurazioa:
 
 
 - Izena ipintzen du.
-- Ruta ipintzen dugu, scr fitxategira.
+- Ruta ipintzen dugu, src karpetara.
 - Baimena denoei ematen dugu.
 - Ziurtasunaren ruta ipintzen dugu.
 - Errore ruta ipintzen dugu.
