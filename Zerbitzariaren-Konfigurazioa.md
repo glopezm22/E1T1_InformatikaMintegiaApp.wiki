@@ -50,8 +50,19 @@ SSH konfigurazioa:
 - Bezeroak bidaltzen dituen hizkuntza-ingurune aldagaiak onartzen ditu.
 - SFTP azpisistemarako exekutagarria zein den ezartzen du.
 
+SSH key sortu
+
+```
+sudo -u backuser ssh-keygen -t rsa -b 4096 -C "backuser"
+
+/home/backuser/.ssh/id_rsa #hau da fitxategia
+ 
+```
+Sortu ondoren gure bezeroan kopiatu behar dugu C:\Users\Usuario\.ssh\ karpetan.
+
 
 SSH zerbitzua kontrolatzeko komandoak
+
 
 ```
 sudo systemctl start ssh
